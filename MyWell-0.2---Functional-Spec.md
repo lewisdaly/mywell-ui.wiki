@@ -1,4 +1,4 @@
-# MyWell Version 0.2 Updates
+### # MyWell Version 0.2 Updates
 
 _Note: this spec document also outlines changes for the server side - which is currently being managed and hosted with Azure MBaaS._
 
