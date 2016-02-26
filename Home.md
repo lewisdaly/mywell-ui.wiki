@@ -1,8 +1,5 @@
-## Welcome to the RainMapMobile wiki!
 
-
-Documentation
-------
+## Documentation
 
 [MyWell 0.2 Functional Spec](https://github.com/lewisdaly/MyWell/wiki/0.2--Functional-Spec)  
 [API Reference](https://github.com/lewisdaly/MyWell/wiki/API-Reference)  
