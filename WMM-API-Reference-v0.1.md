@@ -11,9 +11,8 @@
 
 ## authenticateUser
 
-**GET** `/authenticateUser` finds all unverified users  
-
-**POST** `/authenticateUser` create a new user - defaults to unverified  
+**GET**   `/authenticateUser`   finds all unverified users   
+**POST**   `/authenticateUser`   create a new user - defaults to unverified  
 
 Request Model:
 ```javascript
