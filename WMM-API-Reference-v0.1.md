@@ -128,11 +128,13 @@ Example Response:
 ```
 
 **POST** `/mobilerequest` update the well levels for a given well  
+_note: this probably should be a PUT request_  
+  
 Request Model:
 ```javascript
 {
   "wellDepth":0, //in meters
-  "timestamp:"string", //eg. "2015-06-19"
+  "timestamp":"string", //eg. "2015-06-19"
   "wellID":0
 }
 ```
