@@ -75,5 +75,3 @@ Example Request
 ``` sql
 SMA 000 510934 151125 598 1500 # update well 501 to wt_depth of 1500cm in village with postcode 510934
 ```
-
-## Query
